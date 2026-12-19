@@ -97,7 +97,7 @@ Available color tokens: `--belle-bg`, `--belle-sidebar`, `--belle-surface`, `--b
 
 ## Installation / 安装方式
 
-### From Obsidian Community Themes (once listed)
+### From Obsidian Community Themes
 1. Open **Settings → Appearance → Themes → Manage**.
 2. Search for **Belle Ink** and click **Install and use**.
 
@@ -105,6 +105,22 @@ Available color tokens: `--belle-bg`, `--belle-sidebar`, `--belle-surface`, `--b
 1. Download `manifest.json` and `theme.css` from the [latest release](https://github.com/uvmplus/belle-ink/releases/latest).
 2. Place both files into `<YourVault>/.obsidian/themes/Belle Ink/`.
 3. Enable **Belle Ink** under **Settings → Appearance → Themes**.
+
+---
+
+## Companion Plugins / 配套插件
+
+- [Belle Swipe Nav](https://github.com/uvmplus/belle-swipe-nav) — Browser-style two-finger trackpad swipe Back/Forward navigation（触控板双指前进/后退）
+- [Belle Fold Anchor](https://github.com/uvmplus/belle-fold-anchor) — Keeps headings pinned under your cursor when folding/unfolding（标题折叠/展开不跳动）
+- [Belle Widget Bridge](https://github.com/uvmplus/belle-widget-bridge) — Embeds vault-relative interactive HTML/JS files with live theme sync（库内 HTML 嵌入与主题同步）
+
+---
+
+## Support / 支持项目
+
+If **Belle Ink** makes your daily reading and note-taking more enjoyable, please consider giving the repository a **Star ⭐** on GitHub ([uvmplus/belle-ink](https://github.com/uvmplus/belle-ink)) — it helps more Obsidian users discover the theme and motivates ongoing improvements!
+
+如果 **Belle Ink** 让你的日常阅读和笔记体验更舒心，欢迎顺手去 GitHub（[uvmplus/belle-ink](https://github.com/uvmplus/belle-ink)）点个 **Star ⭐** 支持一下，你的每一颗星都是持续打磨和更新的最大动力！
 
 ---
 
