@@ -696,6 +696,29 @@ body .markdown-source-view.mod-cm6 .cm-content .cm-line.HyperMD-codeblock-begin 
   color: var(--belle-text);
 }
 
+.callout.is-collapsible > .callout-title {
+  cursor: pointer;
+  user-select: none;
+}
+
+.callout.is-collapsible:not(.is-collapsed) > .callout-title {
+  padding-bottom: 8px;
+  margin-bottom: 8px;
+  border-bottom: 1px dashed rgba(var(--callout-color), 0.25);
+}
+
+.callout-content > :first-child {
+  margin-top: 0;
+}
+
+.callout-content > :last-child {
+  margin-bottom: 0;
+}
+
+.callout-content pre {
+  margin: 0.7em 0;
+}
+
 .callout[data-callout="info"],
 .callout[data-callout="note"] {
   --callout-color: var(--belle-accent-rgb);
@@ -927,50 +950,78 @@ body div#editingToolbarModalBar.editingToolbarModalBar {
    Safe, theme-aware building blocks for inline HTML, SVG, DataviewJS,
    Execute Code, and embedded <iframe> interactive diagrams.
    -------------------------------------------------------------------------- */
-/* Native HTML <details> / <summary> — Zero-JS ink-wash collapsible card */
-.markdown-rendered details {
+/* Native HTML <details> / <summary> — Zero-JS ink-wash collapsible card (Reading + Live Preview) */
+.markdown-rendered details,
+.cm-s-obsidian details {
   background-color: var(--belle-surface);
   border: 1px solid var(--belle-border);
   border-radius: var(--radius-m);
   padding: 10px 14px;
   margin: 1em 0;
+  color: var(--belle-text);
+  line-height: 1.7;
   transition: border-color var(--anim-duration-fast) ease;
 }
 
-.markdown-rendered details[open] {
+.cm-s-obsidian .cm-html-embed > details {
+  margin: 0.4em 0;
+}
+
+.markdown-rendered details:hover,
+.cm-s-obsidian details:hover,
+.markdown-rendered details[open],
+.cm-s-obsidian details[open] {
   border-color: var(--belle-border-strong);
 }
 
-.markdown-rendered details > summary {
+.markdown-rendered details > summary,
+.cm-s-obsidian details > summary {
   cursor: pointer;
   font-weight: 600;
+  font-size: 0.94em;
   color: var(--belle-text);
   list-style: none;
   display: flex;
   align-items: center;
   gap: 8px;
   user-select: none;
+  transition: color var(--anim-duration-fast) ease;
 }
 
-.markdown-rendered details > summary::-webkit-details-marker {
+.markdown-rendered details > summary:hover,
+.cm-s-obsidian details > summary:hover {
+  color: var(--belle-accent);
+}
+
+.markdown-rendered details > summary::-webkit-details-marker,
+.cm-s-obsidian details > summary::-webkit-details-marker {
   display: none;
 }
 
-.markdown-rendered details > summary::before {
+.markdown-rendered details > summary::before,
+.cm-s-obsidian details > summary::before {
   content: "▸";
   color: var(--belle-accent);
   font-size: 0.9em;
+  flex-shrink: 0;
   transition: transform var(--anim-duration-fast) ease;
 }
 
-.markdown-rendered details[open] > summary::before {
+.markdown-rendered details[open] > summary::before,
+.cm-s-obsidian details[open] > summary::before {
   transform: rotate(90deg);
 }
 
-.markdown-rendered details[open] > summary {
+.markdown-rendered details[open] > summary,
+.cm-s-obsidian details[open] > summary {
   padding-bottom: 8px;
   margin-bottom: 10px;
   border-bottom: 1px dashed var(--belle-border);
+}
+
+.markdown-rendered details > :last-child,
+.cm-s-obsidian details > :last-child {
+  margin-bottom: 0;
 }
 
 /* Native HTML <kbd> — Ink-wash keycap */
